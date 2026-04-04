@@ -1,0 +1,113 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EditorSidebar from '../components/EditorSidebar.vue';
+import SheetPreview from '../components/SheetPreview.vue';
+---
+<Layout title="Notice Sheet Editor">
+  <div class="flex h-screen overflow-hidden bg-neutral-900 text-neutral-300 font-ui">
+    <EditorSidebar client:load />
+    <SheetPreview  client:load />
+  </div>
+</Layout>
+
+<style is:global>
+  /* ── Base reset ── */
+  html, body { height: 100%; overflow: hidden; margin: 0; }
+
+  /* ── Fonts ── */
+  .font-ui            { font-family: system-ui, -apple-system, sans-serif; }
+  .sheet-font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .sheet-font-body    { font-family: 'Crimson Pro', Georgia, serif; }
+
+  /* ── Tailwind custom colours (referenced by class names) ── */
+  .text-forest-600  { color: #2c6b2c; }
+  .bg-forest-600    { background-color: #2c6b2c; }
+  .border-forest-600{ border-color: #2c6b2c; }
+  .bg-parch-100     { background-color: #f2efe8; }
+
+  /* ── Scrollbar ── */
+  .sidebar-scroll::-webkit-scrollbar       { width: 5px; }
+  .sidebar-scroll::-webkit-scrollbar-track { background: transparent; }
+  .sidebar-scroll::-webkit-scrollbar-thumb { background: #3a3a3a; border-radius: 3px; }
+
+  /* ── Cut line ── */
+  .cut-line {
+    width: 1px;
+    background: repeating-linear-gradient(to bottom, #aaa 0, #aaa 5px, transparent 5px, transparent 10px);
+    flex-shrink: 0;
+  }
+
+  /* ── Sheet outer wrapper ── */
+  #sheet-outer {
+    aspect-ratio: 297 / 210;
+    background: white;
+    box-shadow: 0 8px 48px rgba(0,0,0,0.55);
+    display: flex;
+    overflow: hidden;
+    container-type: inline-size;
+  }
+
+  /* ── Individual half-sheet ── */
+  .notice-sheet {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: white;
+    padding: 2.8% 3%;
+  }
+
+  /* ── Rules ── */
+  .green-rule { border: none; border-top: 2.5px solid #2c6b2c; margin: 0.6% 0 0.5%; }
+  .black-rule { border: none; border-top: 1.5px solid #000;    margin: 0.5% 0 0.4%; }
+  .thin-rule  { border: none; border-top: 0.5px solid #aaa;    margin: 0.4% 0; }
+
+  /* ── Week ahead box ── */
+  .week-box { border: 0.75px solid #bbb; background: #faf9f6; border-radius: 2px; overflow: hidden; }
+
+  /* ── Sidebar tab states ── */
+  .tab-active   { color: #7cb87c !important; border-bottom: 2px solid #7cb87c; }
+  .tab-inactive { color: #666;  border-bottom: 2px solid transparent; }
+
+  /* ── Sidebar input ── */
+  .sd-input {
+    width: 100%;
+    background: #1a1a1a;
+    border: 1px solid #383838;
+    color: #eee;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-family: system-ui, sans-serif;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  .sd-input:focus { border-color: #7cb87c; }
+
+  /* ── Print styles ── */
+  @media print {
+    html, body { height: auto; overflow: visible; }
+    #editor-sidebar { display: none !important; }
+    #preview-area {
+      display: block !important;
+      padding: 0 !important;
+      background: white !important;
+      width: 297mm;
+      height: 210mm;
+      overflow: hidden;
+    }
+    #sheet-outer {
+      width: 297mm !important;
+      height: 210mm !important;
+      aspect-ratio: unset !important;
+      transform: none !important;
+      box-shadow: none !important;
+      margin: 0 !important;
+    }
+    .notice-sheet          { padding: 7mm 8mm 6mm !important; }
+    .green-rule { margin: 2mm 0 1.5mm !important; }
+    .thin-rule  { margin: 1.5mm 0 !important; }
+  }
+  @page { size: A4 landscape; margin: 0; }
+</style>
