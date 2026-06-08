@@ -8,11 +8,11 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^5.1.0",
-    "@astrojs/vue": "^5.0.0",
-    "astro": "^5.5.5",
-    "docx": "^8.5.0",
+    "@astrojs/tailwind": "^6.0.2",
+    "@astrojs/vue": "^6.0.1",
+    "astro": "^6.4.4",
+    "docx": "^9.6.1",
     "tailwindcss": "^3.4.0",
-    "vue": "^3.5.13"
+    "vue": "^3.5.35"
   }
 }
