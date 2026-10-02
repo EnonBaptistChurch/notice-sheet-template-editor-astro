@@ -1,0 +1,3612 @@
+[
+  {
+    "id": "4iqiqqi1qp9esd25mcnplrji2j@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-11-19T13:45:00.000Z",
+    "end": "2026-11-19T15:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "3kohqjlds6v2d2n8aa2hh3verj@google.com",
+    "summary": "Church Member's Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-11-02T19:30:00.000Z",
+    "end": "2026-11-02T20:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "5r5d0cgn1tqb3kbdp6mgtkhae5@google.com",
+    "summary": "GBM Annual Mission Day @ Meeting House, Euston",
+    "description": "Join with Google Meet: https://meet.google.com/fvy-jzjz-ajy\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-24T09:00:00.000Z",
+    "end": "2026-10-24T17:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "6rv1pf84j91ff7pe1dbvlmat63@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2025-10-01T23:00:00.000Z",
+    "end": "2025-10-02T23:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "416e9uf2l3uv4l34p7d8v1ln2a@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2025-10-03T09:00:00.000Z",
+    "end": "2025-10-03T10:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "?Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-18T19:30:00.000Z",
+    "end": "2026-11-18T21:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "15hiea2lnq0pad252i5u8jasrh@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2025-10-17T18:30:00.000Z",
+    "end": "2025-10-17T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-10-02T10:59:19.000Z",
+    "end": "2026-10-02T12:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-10-16T10:59:19.000Z",
+    "end": "2026-10-16T12:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-10-30T11:59:19.000Z",
+    "end": "2026-10-30T13:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-11-13T11:59:19.000Z",
+    "end": "2026-11-13T13:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-11-27T11:59:19.000Z",
+    "end": "2026-11-27T13:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-12-11T11:59:19.000Z",
+    "end": "2026-12-11T13:44:19.000Z",
+    "recurring": true,
+    "masterId": "70amht3g7vcjpciibhojf3tgs4@google.com"
+  },
+  {
+    "id": "3v9b1ga233id0nq9rvh1qelshl@google.com",
+    "summary": "Ladies Bible Study",
+    "description": "",
+    "location": "",
+    "start": "2025-09-22T23:00:00.000Z",
+    "end": "2025-09-23T23:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-28T11:59:19.000Z",
+    "end": "2026-10-28T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-25T11:59:19.000Z",
+    "end": "2026-11-25T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-30T11:59:19.000Z",
+    "end": "2026-12-30T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-27T11:59:19.000Z",
+    "end": "2027-01-27T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-24T11:59:19.000Z",
+    "end": "2027-02-24T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-31T10:59:19.000Z",
+    "end": "2027-03-31T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-28T10:59:19.000Z",
+    "end": "2027-04-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-26T10:59:19.000Z",
+    "end": "2027-05-26T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-30T10:59:19.000Z",
+    "end": "2027-06-30T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-28T10:59:19.000Z",
+    "end": "2027-07-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-25T10:59:19.000Z",
+    "end": "2027-08-25T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-29T10:59:19.000Z",
+    "end": "2027-09-29T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "174qb9vj1ku2v70s2quuejtobd@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Graham Trice",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-11T17:30:00.000Z",
+    "end": "2026-10-11T18:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "31aq3n5p6dngfc3rgtsu92drmu@google.com",
+    "summary": "Holiday Club",
+    "description": "",
+    "location": "",
+    "start": "2025-07-31T09:00:00.000Z",
+    "end": "2025-07-31T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "7ccak5vmimrsr59h3eamn8gq8a@google.com",
+    "summary": "Ladies Bible Study",
+    "description": "",
+    "location": "",
+    "start": "2026-10-07T09:00:00.000Z",
+    "end": "2026-10-07T10:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "6il0h8o42u4hvs63jgt1719tpv@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-12-10T13:45:00.000Z",
+    "end": "2026-12-10T15:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-10-02T18:30:00.000Z",
+    "end": "2026-10-02T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "7bf5ihjmcn2mbotce2bn14rit2@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-10-15T12:45:00.000Z",
+    "end": "2026-10-15T14:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "174qb9vj1ku2v70s2quuejtobd@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-21T09:00:00.000Z",
+    "end": "2026-10-21T10:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Graham Trice",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-27T18:30:00.000Z",
+    "end": "2026-12-27T19:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0t2db08s62te4t3k63jgvnmu5e@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2025-08-08T09:00:00.000Z",
+    "end": "2025-08-08T10:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "4dq65k4uvbvkddtvrn393jrmhd@google.com",
+    "summary": "Holiday Club",
+    "description": "",
+    "location": "",
+    "start": "2025-07-30T09:00:00.000Z",
+    "end": "2025-07-30T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-10-08T10:59:19.000Z",
+    "end": "2026-10-08T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-10-15T10:59:19.000Z",
+    "end": "2026-10-15T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-10-22T10:59:19.000Z",
+    "end": "2026-10-22T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-10-29T11:59:19.000Z",
+    "end": "2026-10-29T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-11-05T11:59:19.000Z",
+    "end": "2026-11-05T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-11-12T11:59:19.000Z",
+    "end": "2026-11-12T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-11-19T11:59:19.000Z",
+    "end": "2026-11-19T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-11-26T11:59:19.000Z",
+    "end": "2026-11-26T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-12-03T11:59:19.000Z",
+    "end": "2026-12-03T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-12-10T11:59:19.000Z",
+    "end": "2026-12-10T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-12-17T11:59:19.000Z",
+    "end": "2026-12-17T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-12-24T11:59:19.000Z",
+    "end": "2026-12-24T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2026-12-31T11:59:19.000Z",
+    "end": "2026-12-31T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-01-07T11:59:19.000Z",
+    "end": "2027-01-07T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-01-14T11:59:19.000Z",
+    "end": "2027-01-14T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-01-21T11:59:19.000Z",
+    "end": "2027-01-21T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-01-28T11:59:19.000Z",
+    "end": "2027-01-28T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-02-04T11:59:19.000Z",
+    "end": "2027-02-04T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-02-11T11:59:19.000Z",
+    "end": "2027-02-11T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-02-18T11:59:19.000Z",
+    "end": "2027-02-18T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-02-25T11:59:19.000Z",
+    "end": "2027-02-25T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-03-04T11:59:19.000Z",
+    "end": "2027-03-04T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-03-11T11:59:19.000Z",
+    "end": "2027-03-11T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-03-18T11:59:19.000Z",
+    "end": "2027-03-18T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-03-25T11:59:19.000Z",
+    "end": "2027-03-25T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-04-01T10:59:19.000Z",
+    "end": "2027-04-01T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-04-08T10:59:19.000Z",
+    "end": "2027-04-08T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-04-15T10:59:19.000Z",
+    "end": "2027-04-15T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-04-22T10:59:19.000Z",
+    "end": "2027-04-22T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-04-29T10:59:19.000Z",
+    "end": "2027-04-29T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-05-06T10:59:19.000Z",
+    "end": "2027-05-06T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-05-13T10:59:19.000Z",
+    "end": "2027-05-13T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-05-20T10:59:19.000Z",
+    "end": "2027-05-20T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-05-27T10:59:19.000Z",
+    "end": "2027-05-27T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-06-03T10:59:19.000Z",
+    "end": "2027-06-03T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-06-10T10:59:19.000Z",
+    "end": "2027-06-10T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-06-17T10:59:19.000Z",
+    "end": "2027-06-17T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-06-24T10:59:19.000Z",
+    "end": "2027-06-24T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-07-01T10:59:19.000Z",
+    "end": "2027-07-01T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-07-08T10:59:19.000Z",
+    "end": "2027-07-08T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-07-15T10:59:19.000Z",
+    "end": "2027-07-15T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-07-22T10:59:19.000Z",
+    "end": "2027-07-22T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-07-29T10:59:19.000Z",
+    "end": "2027-07-29T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-08-05T10:59:19.000Z",
+    "end": "2027-08-05T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-08-12T10:59:19.000Z",
+    "end": "2027-08-12T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-08-19T10:59:19.000Z",
+    "end": "2027-08-19T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-08-26T10:59:19.000Z",
+    "end": "2027-08-26T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-09-02T10:59:19.000Z",
+    "end": "2027-09-02T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-09-09T10:59:19.000Z",
+    "end": "2027-09-09T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-09-16T10:59:19.000Z",
+    "end": "2027-09-16T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-09-23T10:59:19.000Z",
+    "end": "2027-09-23T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "3u19bpora5j4ah1lnkl0p07eh2@google.com",
+    "summary": "First Steps",
+    "description": "",
+    "location": "",
+    "start": "2027-09-30T10:59:19.000Z",
+    "end": "2027-09-30T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "3u19bpora5j4ah1lnkl0p07eh2@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-04T10:59:19.000Z",
+    "end": "2026-10-04T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-11T10:59:19.000Z",
+    "end": "2026-10-11T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-18T10:59:19.000Z",
+    "end": "2026-10-18T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-25T11:59:19.000Z",
+    "end": "2026-10-25T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-01T11:59:19.000Z",
+    "end": "2026-11-01T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-08T11:59:19.000Z",
+    "end": "2026-11-08T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-15T11:59:19.000Z",
+    "end": "2026-11-15T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-22T11:59:19.000Z",
+    "end": "2026-11-22T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-29T11:59:19.000Z",
+    "end": "2026-11-29T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-06T11:59:19.000Z",
+    "end": "2026-12-06T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-13T11:59:19.000Z",
+    "end": "2026-12-13T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-20T11:59:19.000Z",
+    "end": "2026-12-20T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-27T11:59:19.000Z",
+    "end": "2026-12-27T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-03T11:59:19.000Z",
+    "end": "2027-01-03T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-10T11:59:19.000Z",
+    "end": "2027-01-10T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-17T11:59:19.000Z",
+    "end": "2027-01-17T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-24T11:59:19.000Z",
+    "end": "2027-01-24T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-31T11:59:19.000Z",
+    "end": "2027-01-31T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-07T11:59:19.000Z",
+    "end": "2027-02-07T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-14T11:59:19.000Z",
+    "end": "2027-02-14T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-21T11:59:19.000Z",
+    "end": "2027-02-21T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-28T11:59:19.000Z",
+    "end": "2027-02-28T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-07T11:59:19.000Z",
+    "end": "2027-03-07T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-14T11:59:19.000Z",
+    "end": "2027-03-14T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-21T11:59:19.000Z",
+    "end": "2027-03-21T13:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-28T10:59:19.000Z",
+    "end": "2027-03-28T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-04T10:59:19.000Z",
+    "end": "2027-04-04T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-11T10:59:19.000Z",
+    "end": "2027-04-11T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-18T10:59:19.000Z",
+    "end": "2027-04-18T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-25T10:59:19.000Z",
+    "end": "2027-04-25T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-02T10:59:19.000Z",
+    "end": "2027-05-02T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-09T10:59:19.000Z",
+    "end": "2027-05-09T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-16T10:59:19.000Z",
+    "end": "2027-05-16T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-23T10:59:19.000Z",
+    "end": "2027-05-23T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-30T10:59:19.000Z",
+    "end": "2027-05-30T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-06T10:59:19.000Z",
+    "end": "2027-06-06T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-13T10:59:19.000Z",
+    "end": "2027-06-13T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-20T10:59:19.000Z",
+    "end": "2027-06-20T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-27T10:59:19.000Z",
+    "end": "2027-06-27T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-04T10:59:19.000Z",
+    "end": "2027-07-04T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-11T10:59:19.000Z",
+    "end": "2027-07-11T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-18T10:59:19.000Z",
+    "end": "2027-07-18T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-25T10:59:19.000Z",
+    "end": "2027-07-25T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-01T10:59:19.000Z",
+    "end": "2027-08-01T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-08T10:59:19.000Z",
+    "end": "2027-08-08T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-15T10:59:19.000Z",
+    "end": "2027-08-15T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-22T10:59:19.000Z",
+    "end": "2027-08-22T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-29T10:59:19.000Z",
+    "end": "2027-08-29T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-05T10:59:19.000Z",
+    "end": "2027-09-05T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-12T10:59:19.000Z",
+    "end": "2027-09-12T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-19T10:59:19.000Z",
+    "end": "2027-09-19T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-26T10:59:19.000Z",
+    "end": "2027-09-26T12:14:19.000Z",
+    "recurring": true,
+    "masterId": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com"
+  },
+  {
+    "id": "3nsm2bt7jseq0uj8ib5l746g82@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2025-09-03T23:00:00.000Z",
+    "end": "2025-09-04T23:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "7nh0n3ki4ja24ckhk745sub3tg@google.com",
+    "summary": "Ladies Bible Study",
+    "description": "",
+    "location": "",
+    "start": "2025-09-08T23:00:00.000Z",
+    "end": "2025-09-09T23:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "6r0no1l6o6k1evfkq9f5ajec3r@google.com",
+    "summary": "Church BBQ",
+    "description": "",
+    "location": "",
+    "start": "2026-08-01T11:00:00.000Z",
+    "end": "2026-08-01T16:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Graham Trice",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-01T11:15:00.000Z",
+    "end": "2026-11-01T12:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-28T11:59:19.000Z",
+    "end": "2026-10-28T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-25T11:59:19.000Z",
+    "end": "2026-11-25T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-30T11:59:19.000Z",
+    "end": "2026-12-30T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-27T11:59:19.000Z",
+    "end": "2027-01-27T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-24T11:59:19.000Z",
+    "end": "2027-02-24T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-31T10:59:19.000Z",
+    "end": "2027-03-31T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-28T10:59:19.000Z",
+    "end": "2027-04-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-26T10:59:19.000Z",
+    "end": "2027-05-26T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-30T10:59:19.000Z",
+    "end": "2027-06-30T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-28T10:59:19.000Z",
+    "end": "2027-07-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-25T10:59:19.000Z",
+    "end": "2027-08-25T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-29T10:59:19.000Z",
+    "end": "2027-09-29T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "qlecsrohhgruat7i0viq75bd7c@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p@google.com",
+    "summary": "Morning Service - Chola Mukanga",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-07-26T10:15:00.000Z",
+    "end": "2026-07-26T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-10-04T10:59:19.000Z",
+    "end": "2026-10-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-10-11T10:59:19.000Z",
+    "end": "2026-10-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-10-18T10:59:19.000Z",
+    "end": "2026-10-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-10-25T11:59:19.000Z",
+    "end": "2026-10-25T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-11-01T11:59:19.000Z",
+    "end": "2026-11-01T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-11-08T11:59:19.000Z",
+    "end": "2026-11-08T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-11-15T11:59:19.000Z",
+    "end": "2026-11-15T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-11-22T11:59:19.000Z",
+    "end": "2026-11-22T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-11-29T11:59:19.000Z",
+    "end": "2026-11-29T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-12-06T11:59:19.000Z",
+    "end": "2026-12-06T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-12-13T11:59:19.000Z",
+    "end": "2026-12-13T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-12-20T11:59:19.000Z",
+    "end": "2026-12-20T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2026-12-27T11:59:19.000Z",
+    "end": "2026-12-27T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-01-03T11:59:19.000Z",
+    "end": "2027-01-03T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-01-10T11:59:19.000Z",
+    "end": "2027-01-10T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-01-17T11:59:19.000Z",
+    "end": "2027-01-17T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-01-24T11:59:19.000Z",
+    "end": "2027-01-24T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-01-31T11:59:19.000Z",
+    "end": "2027-01-31T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-02-07T11:59:19.000Z",
+    "end": "2027-02-07T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-02-14T11:59:19.000Z",
+    "end": "2027-02-14T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-02-21T11:59:19.000Z",
+    "end": "2027-02-21T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-02-28T11:59:19.000Z",
+    "end": "2027-02-28T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-03-07T11:59:19.000Z",
+    "end": "2027-03-07T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-03-14T11:59:19.000Z",
+    "end": "2027-03-14T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-03-21T11:59:19.000Z",
+    "end": "2027-03-21T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-03-28T10:59:19.000Z",
+    "end": "2027-03-28T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-04-04T10:59:19.000Z",
+    "end": "2027-04-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-04-11T10:59:19.000Z",
+    "end": "2027-04-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-04-18T10:59:19.000Z",
+    "end": "2027-04-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-04-25T10:59:19.000Z",
+    "end": "2027-04-25T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-05-02T10:59:19.000Z",
+    "end": "2027-05-02T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-05-09T10:59:19.000Z",
+    "end": "2027-05-09T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-05-16T10:59:19.000Z",
+    "end": "2027-05-16T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-05-23T10:59:19.000Z",
+    "end": "2027-05-23T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-05-30T10:59:19.000Z",
+    "end": "2027-05-30T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-06-06T10:59:19.000Z",
+    "end": "2027-06-06T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-06-13T10:59:19.000Z",
+    "end": "2027-06-13T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-06-20T10:59:19.000Z",
+    "end": "2027-06-20T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-06-27T10:59:19.000Z",
+    "end": "2027-06-27T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-07-04T10:59:19.000Z",
+    "end": "2027-07-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-07-11T10:59:19.000Z",
+    "end": "2027-07-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-07-18T10:59:19.000Z",
+    "end": "2027-07-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-07-25T10:59:19.000Z",
+    "end": "2027-07-25T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-08-01T10:59:19.000Z",
+    "end": "2027-08-01T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-08-08T10:59:19.000Z",
+    "end": "2027-08-08T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-08-15T10:59:19.000Z",
+    "end": "2027-08-15T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-08-22T10:59:19.000Z",
+    "end": "2027-08-22T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-08-29T10:59:19.000Z",
+    "end": "2027-08-29T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-09-05T10:59:19.000Z",
+    "end": "2027-09-05T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-09-12T10:59:19.000Z",
+    "end": "2027-09-12T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-09-19T10:59:19.000Z",
+    "end": "2027-09-19T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "s0csglehl1emqg518sm62brf28@google.com",
+    "summary": "Sunday Club",
+    "description": "",
+    "location": "",
+    "start": "2027-09-26T10:59:19.000Z",
+    "end": "2027-09-26T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "s0csglehl1emqg518sm62brf28@google.com"
+  },
+  {
+    "id": "3o9am3hegpg0u8kb1do0su6v32@google.com",
+    "summary": "Prayer Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-08-30T17:00:00.000Z",
+    "end": "2026-08-30T17:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Kunda Kalifungwa",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-01T18:30:00.000Z",
+    "end": "2026-11-01T19:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "6g1b9mqb0tlu6hlktd8n95gt30@google.com",
+    "summary": "?Joint Meeting @ Wigmore Evangelical Free Church",
+    "description": "",
+    "location": "",
+    "start": "2026-11-17T19:30:00.000Z",
+    "end": "2026-11-17T20:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "26k4nedrum53ts93e9npckl6aj@google.com",
+    "summary": "Ladies Bible Study",
+    "description": "",
+    "location": "",
+    "start": "2026-12-02T10:00:00.000Z",
+    "end": "2026-12-02T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-04T10:59:19.000Z",
+    "end": "2026-10-04T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-01T11:59:19.000Z",
+    "end": "2026-11-01T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-06T11:59:19.000Z",
+    "end": "2026-12-06T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-03T11:59:19.000Z",
+    "end": "2027-01-03T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-02-07T11:59:19.000Z",
+    "end": "2027-02-07T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-03-07T11:59:19.000Z",
+    "end": "2027-03-07T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-04-04T10:59:19.000Z",
+    "end": "2027-04-04T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-02T10:59:19.000Z",
+    "end": "2027-05-02T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-06-06T10:59:19.000Z",
+    "end": "2027-06-06T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-07-04T10:59:19.000Z",
+    "end": "2027-07-04T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-01T10:59:19.000Z",
+    "end": "2027-08-01T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com",
+    "summary": "Lord's Supper",
+    "description": "Join with Google Meet: https://meet.google.com/hsg-jadu-oou\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-09-05T10:59:19.000Z",
+    "end": "2027-09-05T11:29:19.000Z",
+    "recurring": true,
+    "masterId": "3vl9pm1lqh91j1kmhen4130i3n_R20261004T164500@google.com"
+  },
+  {
+    "id": "3bf39m3d0s5ohqu5co43mm7sij@google.com",
+    "summary": "Holiday Club",
+    "description": "",
+    "location": "",
+    "start": "2025-08-01T09:00:00.000Z",
+    "end": "2025-08-01T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Missionary Meeting - Rajkumar",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-28T19:30:00.000Z",
+    "end": "2026-10-28T21:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-07-26T17:30:00.000Z",
+    "end": "2026-07-26T18:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "1p6rs7vtdme7da43urrfe67hbv@google.com",
+    "summary": "Welcome Lunch",
+    "description": "Join with Google Meet: https://meet.google.com/nni-ebcs-uno\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-25T14:00:00.000Z",
+    "end": "2026-10-25T14:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "65o2ckhtmac94nh704gdobnq57@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2025-09-05T18:30:00.000Z",
+    "end": "2025-09-05T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "12agps38gectr52cme703g40on@google.com",
+    "summary": "End of Year Prayer",
+    "description": "",
+    "location": "",
+    "start": "2026-12-31T19:30:00.000Z",
+    "end": "2026-12-31T20:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "2494rpm7qvbcdl2msrlsiqke1q@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2025-09-17T23:00:00.000Z",
+    "end": "2025-09-18T23:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "70amht3g7vcjpciibhojf3tgs4@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-12-11T19:30:00.000Z",
+    "end": "2026-12-11T21:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Graham Trice",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-29T18:30:00.000Z",
+    "end": "2026-11-29T19:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "qlecsrohhgruat7i0viq75bd7c@google.com",
+    "summary": "Small Groups",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-21T18:45:00.000Z",
+    "end": "2026-10-21T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-04T10:59:19.000Z",
+    "end": "2026-10-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-11T10:59:19.000Z",
+    "end": "2026-10-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-18T10:59:19.000Z",
+    "end": "2026-10-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-10-25T11:59:19.000Z",
+    "end": "2026-10-25T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-01T11:59:19.000Z",
+    "end": "2026-11-01T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-08T11:59:19.000Z",
+    "end": "2026-11-08T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-15T11:59:19.000Z",
+    "end": "2026-11-15T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-22T11:59:19.000Z",
+    "end": "2026-11-22T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-11-29T11:59:19.000Z",
+    "end": "2026-11-29T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-06T11:59:19.000Z",
+    "end": "2026-12-06T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-13T11:59:19.000Z",
+    "end": "2026-12-13T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-20T11:59:19.000Z",
+    "end": "2026-12-20T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2026-12-27T11:59:19.000Z",
+    "end": "2026-12-27T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-03T11:59:19.000Z",
+    "end": "2027-01-03T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-10T11:59:19.000Z",
+    "end": "2027-01-10T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-17T11:59:19.000Z",
+    "end": "2027-01-17T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-24T11:59:19.000Z",
+    "end": "2027-01-24T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-01-31T11:59:19.000Z",
+    "end": "2027-01-31T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-02-07T11:59:19.000Z",
+    "end": "2027-02-07T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-02-14T11:59:19.000Z",
+    "end": "2027-02-14T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-02-21T11:59:19.000Z",
+    "end": "2027-02-21T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-02-28T11:59:19.000Z",
+    "end": "2027-02-28T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-03-07T11:59:19.000Z",
+    "end": "2027-03-07T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-03-14T11:59:19.000Z",
+    "end": "2027-03-14T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-03-21T11:59:19.000Z",
+    "end": "2027-03-21T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-03-28T10:59:19.000Z",
+    "end": "2027-03-28T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-04-04T10:59:19.000Z",
+    "end": "2027-04-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-04-11T10:59:19.000Z",
+    "end": "2027-04-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-04-18T10:59:19.000Z",
+    "end": "2027-04-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-04-25T10:59:19.000Z",
+    "end": "2027-04-25T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-02T10:59:19.000Z",
+    "end": "2027-05-02T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-09T10:59:19.000Z",
+    "end": "2027-05-09T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-16T10:59:19.000Z",
+    "end": "2027-05-16T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-23T10:59:19.000Z",
+    "end": "2027-05-23T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-05-30T10:59:19.000Z",
+    "end": "2027-05-30T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-06-06T10:59:19.000Z",
+    "end": "2027-06-06T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-06-13T10:59:19.000Z",
+    "end": "2027-06-13T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-06-20T10:59:19.000Z",
+    "end": "2027-06-20T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-06-27T10:59:19.000Z",
+    "end": "2027-06-27T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-07-04T10:59:19.000Z",
+    "end": "2027-07-04T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-07-11T10:59:19.000Z",
+    "end": "2027-07-11T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-07-18T10:59:19.000Z",
+    "end": "2027-07-18T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-07-25T10:59:19.000Z",
+    "end": "2027-07-25T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-01T10:59:19.000Z",
+    "end": "2027-08-01T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-08T10:59:19.000Z",
+    "end": "2027-08-08T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-15T10:59:19.000Z",
+    "end": "2027-08-15T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-22T10:59:19.000Z",
+    "end": "2027-08-22T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-08-29T10:59:19.000Z",
+    "end": "2027-08-29T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-09-05T10:59:19.000Z",
+    "end": "2027-09-05T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-09-12T10:59:19.000Z",
+    "end": "2027-09-12T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-09-19T10:59:19.000Z",
+    "end": "2027-09-19T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com",
+    "summary": "Evening Service - Pastor Paul Relf",
+    "description": "Hi\n\nJoin with Google Meet: https://meet.google.com/swt-rqif-tca\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "",
+    "start": "2027-09-26T10:59:19.000Z",
+    "end": "2027-09-26T11:59:19.000Z",
+    "recurring": true,
+    "masterId": "0gpu7670inb1j13o7u7lapnfql_R20260816T173000@google.com"
+  },
+  {
+    "id": "64pc9ak4j9rt9ek4q4muikl5t4@google.com",
+    "summary": "Ladies Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-11-05T13:45:00.000Z",
+    "end": "2026-11-05T15:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Prayer Time",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-23T19:30:00.000Z",
+    "end": "2026-12-23T21:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Christmas Family Service - Pastor Paul Relf",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-20T11:15:00.000Z",
+    "end": "2026-12-20T12:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "68mb9go10989i2ntrr9oe5d35d@google.com",
+    "summary": "Holiday Bible Club Day",
+    "description": "",
+    "location": "",
+    "start": "2026-07-30T09:00:00.000Z",
+    "end": "2026-07-30T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "7cgmndpgoc9q2nc9g5irnm8nbp@google.com",
+    "summary": "Men's Lunch",
+    "description": "",
+    "location": "",
+    "start": "2026-11-22T14:00:00.000Z",
+    "end": "2026-11-22T15:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "49mbnfk2i1gek1p6gqa476u0nu@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2026-07-17T18:30:00.000Z",
+    "end": "2026-07-17T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "4nbaovapavutmeqgknudfpd4b8@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2025-09-19T18:30:00.000Z",
+    "end": "2025-09-19T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "2mi8gs6csejd4rmo1lpu0c1eh3@google.com",
+    "summary": "Sunday Club Prize Giving",
+    "description": "",
+    "location": "",
+    "start": "2025-07-20T16:00:00.000Z",
+    "end": "2025-07-20T17:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "3i68gju3vjaoqe1fg2q6ke5v15@google.com",
+    "summary": "Prayer Meeting",
+    "description": "",
+    "location": "",
+    "start": "2026-07-26T17:00:00.000Z",
+    "end": "2026-07-26T17:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "4ll48qvgh2scnj6tu7p67l6ek3@google.com",
+    "summary": "Christmas Day Service",
+    "description": "",
+    "location": "",
+    "start": "2026-12-25T10:00:00.000Z",
+    "end": "2026-12-25T11:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-07T10:59:19.000Z",
+    "end": "2026-10-07T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-14T10:59:19.000Z",
+    "end": "2026-10-14T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-21T10:59:19.000Z",
+    "end": "2026-10-21T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-28T11:59:19.000Z",
+    "end": "2026-10-28T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-04T11:59:19.000Z",
+    "end": "2026-11-04T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-11T11:59:19.000Z",
+    "end": "2026-11-11T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-18T11:59:19.000Z",
+    "end": "2026-11-18T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-11-25T11:59:19.000Z",
+    "end": "2026-11-25T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-02T11:59:19.000Z",
+    "end": "2026-12-02T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-09T11:59:19.000Z",
+    "end": "2026-12-09T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-16T11:59:19.000Z",
+    "end": "2026-12-16T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-23T11:59:19.000Z",
+    "end": "2026-12-23T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-12-30T11:59:19.000Z",
+    "end": "2026-12-30T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-06T11:59:19.000Z",
+    "end": "2027-01-06T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-13T11:59:19.000Z",
+    "end": "2027-01-13T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-20T11:59:19.000Z",
+    "end": "2027-01-20T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-01-27T11:59:19.000Z",
+    "end": "2027-01-27T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-03T11:59:19.000Z",
+    "end": "2027-02-03T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-10T11:59:19.000Z",
+    "end": "2027-02-10T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-17T11:59:19.000Z",
+    "end": "2027-02-17T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-02-24T11:59:19.000Z",
+    "end": "2027-02-24T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-03T11:59:19.000Z",
+    "end": "2027-03-03T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-10T11:59:19.000Z",
+    "end": "2027-03-10T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-17T11:59:19.000Z",
+    "end": "2027-03-17T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-24T11:59:19.000Z",
+    "end": "2027-03-24T13:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-03-31T10:59:19.000Z",
+    "end": "2027-03-31T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-07T10:59:19.000Z",
+    "end": "2027-04-07T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-14T10:59:19.000Z",
+    "end": "2027-04-14T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-21T10:59:19.000Z",
+    "end": "2027-04-21T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-04-28T10:59:19.000Z",
+    "end": "2027-04-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-05T10:59:19.000Z",
+    "end": "2027-05-05T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-12T10:59:19.000Z",
+    "end": "2027-05-12T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-19T10:59:19.000Z",
+    "end": "2027-05-19T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-05-26T10:59:19.000Z",
+    "end": "2027-05-26T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-02T10:59:19.000Z",
+    "end": "2027-06-02T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-09T10:59:19.000Z",
+    "end": "2027-06-09T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-16T10:59:19.000Z",
+    "end": "2027-06-16T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-23T10:59:19.000Z",
+    "end": "2027-06-23T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-06-30T10:59:19.000Z",
+    "end": "2027-06-30T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-07T10:59:19.000Z",
+    "end": "2027-07-07T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-14T10:59:19.000Z",
+    "end": "2027-07-14T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-21T10:59:19.000Z",
+    "end": "2027-07-21T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-07-28T10:59:19.000Z",
+    "end": "2027-07-28T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-04T10:59:19.000Z",
+    "end": "2027-08-04T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-11T10:59:19.000Z",
+    "end": "2027-08-11T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-18T10:59:19.000Z",
+    "end": "2027-08-18T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-08-25T10:59:19.000Z",
+    "end": "2027-08-25T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-01T10:59:19.000Z",
+    "end": "2027-09-01T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-08T10:59:19.000Z",
+    "end": "2027-09-08T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-15T10:59:19.000Z",
+    "end": "2027-09-15T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-22T10:59:19.000Z",
+    "end": "2027-09-22T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com",
+    "summary": "Bible Study & Prayer Meeting",
+    "description": "",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2027-09-29T10:59:19.000Z",
+    "end": "2027-09-29T12:29:19.000Z",
+    "recurring": true,
+    "masterId": "5nstlh5p8n3ukk5po9j3e2ccr2@google.com"
+  },
+  {
+    "id": "53ih7k57lfatt6vrgmbbvslq6b@google.com",
+    "summary": "Ladies Bible Study",
+    "description": "",
+    "location": "",
+    "start": "2026-11-11T10:00:00.000Z",
+    "end": "2026-11-11T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-10-02T10:59:19.000Z",
+    "end": "2026-10-02T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-10-16T10:59:19.000Z",
+    "end": "2026-10-16T12:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-10-30T11:59:19.000Z",
+    "end": "2026-10-30T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-11-13T11:59:19.000Z",
+    "end": "2026-11-13T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-11-27T11:59:19.000Z",
+    "end": "2026-11-27T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-12-11T11:59:19.000Z",
+    "end": "2026-12-11T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "2lpjgfoeichf4vl64k76vq24ti@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2026-12-25T11:59:19.000Z",
+    "end": "2026-12-25T13:59:19.000Z",
+    "recurring": true,
+    "masterId": "2lpjgfoeichf4vl64k76vq24ti@google.com"
+  },
+  {
+    "id": "020pem62rvlbbdn1m9mghlla3p_R20260809T101500@google.com",
+    "summary": "Morning Service - Kunda Kalifungwa",
+    "description": "Join with Google Meet: https://meet.google.com/vwd-zvqo-zdk\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
+    "location": "Enon Baptist Church, Skinner St, Chatham ME4 5RF, UK",
+    "start": "2026-10-11T10:15:00.000Z",
+    "end": "2026-10-11T11:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "6n51cc49mhqc5j0fjk1qfeuoe1@google.com",
+    "summary": "Coffee Morning",
+    "description": "",
+    "location": "",
+    "start": "2025-09-05T09:00:00.000Z",
+    "end": "2025-09-05T10:30:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "71clfo6i0d9fle47jkmkjv0l6s@google.com",
+    "summary": "Discoverers",
+    "description": "",
+    "location": "",
+    "start": "2025-10-03T18:30:00.000Z",
+    "end": "2025-10-03T20:15:00.000Z",
+    "recurring": false,
+    "masterId": null
+  },
+  {
+    "id": "36n78ephnmio2qeu2mi7h1uvah@google.com",
+    "summary": "Sunday Club Prize Giving",
+    "description": "Paul Relf is Preaching",
+    "location": "",
+    "start": "2026-07-19T16:00:00.000Z",
+    "end": "2026-07-19T17:00:00.000Z",
+    "recurring": false,
+    "masterId": null
+  }
+]

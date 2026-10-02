@@ -1,6 +1,7 @@
 export interface SheetEvent {
   time: string;
   desc: string;
+  hidden: boolean;
 }
 
 export interface SheetDay {
@@ -11,12 +12,18 @@ export interface SheetDay {
 export interface SheetNotice {
   title: string;
   body: string;
+  hidden: boolean;
 }
 
 export interface Sheet {
   churchName: string;
   date: string;
   preacher: string;
+  preacherCount: number;
+  morningMessage: string;
+  morningMessageBibleReference: string;
+  eveningMessage?: string;
+  eveningMessageBibleReference?: string;
   times: string;
   address: string;
   website: string;
@@ -31,4 +38,5 @@ export interface AdvanceNotice {
     date: string;
     time?: string | null;
     desc: string;
+    hidden: boolean;
 }

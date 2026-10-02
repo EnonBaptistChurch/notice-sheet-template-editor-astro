@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { sheet, fontScale } from '../store';
+import { sheet } from '../../store/sheet';
+import { fontScale } from '../../store/fonts';
 
 const fields = [
   { label: 'Church Name',      model: 'churchName' as const },
@@ -8,6 +9,10 @@ const fields = [
   { label: 'Service Times',    model: 'times'      as const },
   { label: 'Address',          model: 'address'    as const },
   { label: 'Website',          model: 'website'    as const },
+  { label: 'Morning Message',   model: 'morningMessage'    as const },
+  { label: 'Morning Message Bible Reference',   model: 'morningMessageBibleReference'    as const },
+  { label: 'Evening Message',   model: 'eveningMessage'    as const },
+  { label: 'Evening Message Bible Reference',   model: 'eveningMessageBibleReference'    as const },
 ];
 </script>
 

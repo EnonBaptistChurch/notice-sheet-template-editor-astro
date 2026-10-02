@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { sheet } from '../store';
+import { sheet } from '../../store/sheet';
 </script>
 
 <template>

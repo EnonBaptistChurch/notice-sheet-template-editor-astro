@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted } from 'vue';
-import { sheet } from '../store';
+import { sheet } from '../store/sheet.ts';
 import NoticeSheetContent from './NoticeSheetContent.vue';
 
 const sheetStyle = ref<Record<string, string>>({});

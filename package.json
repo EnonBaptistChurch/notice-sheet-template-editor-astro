@@ -3,9 +3,10 @@
   "type": "module",
   "version": "1.0.0",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "dev": "npm run calendar && astro dev",
+    "build": "npm run calendar && your-static-site-build-command",
+    "preview": "astro preview",
+    "calendar": "node scripts/build-calendar.js"
   },
   "dependencies": {
     "@astrojs/vue": "^6.0.1",

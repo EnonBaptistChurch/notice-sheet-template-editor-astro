@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import { wordStatus, wordStatusError } from '../store';
-import { useWordExport } from '../composables/useWordExport';
+import { wordStatus, wordStatusError } from '../../store.ts';
+import { useWordExport } from '../../composables/useWordExport.ts';
 import TabDetails from './TabDetails.vue';
 import TabVerse from './TabVerse.vue';
 import TabEvents from './TabEvents.vue';

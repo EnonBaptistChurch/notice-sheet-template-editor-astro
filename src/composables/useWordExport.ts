@@ -1,4 +1,5 @@
-import { sheet, wordStatus, wordStatusError } from '../store';
+import { wordStatus, wordStatusError } from '../store';
+import { sheet } from '../store/sheet'
 
 export function useWordExport() {
   function doWord() {
