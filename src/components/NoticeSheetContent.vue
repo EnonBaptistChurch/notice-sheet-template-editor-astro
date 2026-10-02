@@ -87,7 +87,7 @@ const shortDate = (dateStr: string, year: number = new Date().getFullYear()) => 
           <div class="flex">
           
           <div class="flex gap-1">
-            <div :style="{ fontSize: fs.weekTitle }" class="font-bold sheet-font-display text-neutral-900 mr-2">THE WEEK AHEAD</div>
+            <div :style="{ fontSize: fs.weekTitle }" class="font-bold sheet-font-display text-neutral-900 mr-2">Week Ahead</div>
           </div>
           <div :style="{ fontSize: fs.eventDay }" class="text-neutral-500 italic">- God Willing</div>
           </div>
@@ -101,9 +101,12 @@ const shortDate = (dateStr: string, year: number = new Date().getFullYear()) => 
           </div>
           <div v-if="sheet.advanceNotices.length > 0" >
             <div class="h-[10px]" v-if="sheet.advanceNotices.length > 0" >
-
+                
             </div>
-            <div v-if="sheet.advanceNotices.filter(n => !n.hidden).length > 0" :style="{ fontSize: fs.weekTitle }" class="font-bold  sheet-font-display text-neutral-900">ADVANCE NOTICES</div>
+            <hr class="thin-rule mt-4" style="flex-shrink:0">
+            <div v-if="sheet.advanceNotices.filter(n => !n.hidden).length > 0" 
+              :style="{ fontSize: fs.weekTitle }" 
+              class="font-bold  sheet-font-display text-neutral-900">Advanced Notices</div>
             <div
                 v-for="(notice, i) in sheet.advanceNotices.filter(n => !n.hidden)"
                 :key="i"
