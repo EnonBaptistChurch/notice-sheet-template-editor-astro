@@ -9,11 +9,12 @@
     "calendar": "node scripts/build-calendar.js"
   },
   "dependencies": {
-    "@astrojs/vue": "^7.0.1",
-    "@tailwindcss/vite": "^4.3.2",
-    "astro": "^7.0.7",
-    "docx": "^9.7.1",
-    "tailwindcss": "^4.3.1",
-    "vue": "^3.5.38"
+    "@astrojs/vue": "^7.0.3",
+    "@tailwindcss/vite": "^4.3.3",
+    "astro": "^7.3.8",
+    "docx": "^9.10.0",
+    "ical.js": "^2.2.1",
+    "tailwindcss": "^4.3.3",
+    "vue": "^3.5.44"
   }
 }
