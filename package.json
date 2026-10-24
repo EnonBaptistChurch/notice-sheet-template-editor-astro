@@ -9,7 +9,7 @@
     "calendar": "node scripts/build-calendar.js"
   },
   "dependencies": {
-    "@astrojs/vue": "^7.0.3",
+    "@astrojs/vue": "^7.1.2",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.8",
     "docx": "^9.10.0",
