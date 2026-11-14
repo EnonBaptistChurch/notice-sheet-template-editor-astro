@@ -4,7 +4,7 @@ import EditorSidebar from '../components/Editor/EditorSidebar.vue';
 import SheetPreview from '../components/SheetPreview.vue';
 ---
 <Layout title="Notice Sheet Editor">
-  <div class="flex h-screen overflow-hidden bg-neutral-900 text-neutral-300 font-ui">
+  <div class="app-shell flex h-screen overflow-hidden bg-neutral-900 text-neutral-300 font-ui">
     <EditorSidebar client:load />
     <SheetPreview  client:load />
   </div>
@@ -38,13 +38,18 @@ import SheetPreview from '../components/SheetPreview.vue';
   }
 
   /* ── Sheet outer wrapper ── */
-  #sheet-outer {
+  .sheet-outer {
     aspect-ratio: 297 / 210;
     background: white;
     box-shadow: 0 8px 48px rgba(0,0,0,0.55);
     display: flex;
     overflow: hidden;
     container-type: inline-size;
+  }
+
+  /* ── Ruled note lines (sermon notes page) ── */
+  .notes-lines {
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, #cfcfcf 27px, #cfcfcf 28px);
   }
 
   /* ── Individual half-sheet ── */
@@ -89,15 +94,18 @@ import SheetPreview from '../components/SheetPreview.vue';
   @media print {
     html, body { height: auto; overflow: visible; }
     #editor-sidebar { display: none !important; }
+    .app-shell { display: block !important; height: auto !important; overflow: visible !important; }
     #preview-area {
       display: block !important;
       padding: 0 !important;
       background: white !important;
       width: 297mm;
-      height: 210mm;
-      overflow: hidden;
+      height: auto;
+      overflow: visible;
     }
-    #sheet-outer {
+    .sheets { display: block !important; margin: 0 !important; }
+    .sheet-outer:not(:last-child) { break-after: page; }
+    .sheet-outer {
       width: 297mm !important;
       height: 210mm !important;
       aspect-ratio: unset !important;

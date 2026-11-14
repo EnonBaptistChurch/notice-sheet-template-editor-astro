@@ -50,6 +50,7 @@ export const loadCalendarIntoSheet = async () => {
   }));
 
   // 3. Assign advance notices to reactive sheet
+  const manualNotices = sheet.advanceNotices.filter(notice => notice.manual);
   sheet.advanceNotices = advanceNotices.map((evt: any) => {
     const date = formatDateHeading(evt.date);
     const time = evt.startTime;
@@ -65,7 +66,7 @@ export const loadCalendarIntoSheet = async () => {
       desc,
       hidden: existing?.hidden ?? false,
     };
-  });
+  }).concat(manualNotices);
 
   sheet.preacher = s.speakers.join(", ");
   sheet.preacherCount = s.speakers.length

@@ -35,9 +35,13 @@ src/
 ## Features
 
 - **Live preview** — edits appear instantly on the scaled A4 sheet
+- **Smart notice placement** — notices fill the left column first, then the space under the Week Ahead box; anything that still won't fit is flagged (and shown per-notice in the Notices tab)
+- **Sermon notes page** — page 2 repeats the sermon titles and texts with ruled lines for notes (preview, print and Word)
 - **Two-up layout** — two identical halves separated by a dashed cut line, ready to fold
 - **Print / PDF** — browser print dialog, A4 landscape, sidebar hidden
-- **Export Word** — generates a `.docx` with proper layout via the `docx` package
+- **Export Word** — generates a `.docx` laid out like the preview and embeds the local QR and church photos. Word uses the same Playfair Display and Crimson Pro fonts as the preview; install both fonts on the computer opening the document to prevent font substitution.
+- **Saved default notices** — save notices as reusable presets in this browser, then add them from the Notices tab dropdown.
+- **Advanced notices** — edit calendar notices or add custom dated notices in the Events tab.
 - **Tailwind CSS** — custom `forest` and `parch` colour palettes
 
 ## Scripts

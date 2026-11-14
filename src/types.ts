@@ -39,4 +39,5 @@ export interface AdvanceNotice {
     time?: string | null;
     desc: string;
     hidden: boolean;
+    manual?: boolean;
 }

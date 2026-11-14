@@ -2,6 +2,7 @@
 import { ref, onMounted, onUnmounted } from 'vue';
 import { sheet } from '../store/sheet.ts';
 import NoticeSheetContent from './NoticeSheetContent.vue';
+import NotesSheetContent from './NotesSheetContent.vue';
 
 const sheetStyle = ref<Record<string, string>>({});
 
@@ -37,13 +38,14 @@ onUnmounted(() => {
 <template>
   <div
     id="preview-area"
-    class="flex-1 bg-neutral-700 overflow-auto flex items-center justify-center p-5"
+    class="flex-1 bg-neutral-700 overflow-auto flex p-5"
   >
-    <div id="sheet-outer" :style="sheetStyle">
+    <div class="sheets m-auto flex flex-col gap-6">
+    <div id="sheet-outer" class="sheet-outer" :style="sheetStyle">
 
       <!-- LEFT SHEET -->
       <div class="notice-sheet">
-        <NoticeSheetContent :sheet="sheet" />
+        <NoticeSheetContent :sheet="sheet" report />
       </div>
 
       <!-- CUT LINE -->
@@ -54,6 +56,18 @@ onUnmounted(() => {
         <NoticeSheetContent :sheet="sheet" />
       </div>
 
+    </div>
+
+    <!-- PAGE 2: sermon titles + texts with room for notes -->
+    <div class="sheet-outer" :style="sheetStyle">
+      <div class="notice-sheet">
+        <NotesSheetContent :sheet="sheet" />
+      </div>
+      <div class="cut-line"></div>
+      <div class="notice-sheet">
+        <NotesSheetContent :sheet="sheet" />
+      </div>
+    </div>
     </div>
   </div>
 </template>
